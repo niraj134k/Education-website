@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>University Website Design</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;600;700&display=swap"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+    />
+  </head>
+  <body>
+    <section class="sub-header">
+      <nav>
+        <a href="index.html"><img src="eduford_img/logo.png" /></a>
+        <div class="nav-links" id="navLinks">
+          <i class="fa fa-times" onclick="hideMenu()"></i>
+          <ul>
+            <li><a href="index.html">HOME</a></li>
+            <li><a href="about.html">ABOUT</a></li>
+            <li><a href="course.html">COURSE</a></li>
+            <li><a href="blog.html">BLOG</a></li>
+            <li><a href="contact.html">CONTACT</a></li>
+          </ul>
+        </div>
+        <i class="fa fa-bars" onclick="showMenu()"></i>
+      </nav>
+      <h1>Our Certifications & Online Programs For 2026</h1>
+    </section>
+
+    <!-- blog page content -->
+     <section class="blog-content">
+        <div class="row">
+          <div class="blog-left">
+            <img src="eduford_img/certificate.jpg" alt="">
+            <h2>Our Certifications & Online Programs For 2026</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequatur aspernatur officiis, nostrum neque dolorem qui minus quaerat laboriosam id. Sunt itaque quas tempora culpa dolores dolorum. Alias neque odio modi.</p>
+            <br>
+            <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Placeat pariatur neque reprehenderit nihil numquam tenetur et dolore minima ullam illo consequatur eligendi voluptas commodi officiis magni ratione inventore impedit quibusdam odio nobis eveniet, amet vero? Unde officiis quia veritatis temporibus debitis numquam iste ipsum explicabo fugiat et est quas doloribus soluta deserunt minus quis laboriosam distinctio earum dignissimos, possimus, tempora porro in! Laborum, rerum excepturi fugit aliquid harum minus facilis adipisci, enim ipsam veritatis odit voluptatem quaerat deserunt, similique cupiditate dolores? Maxime quas eum fugit, ab molestiae quaerat vero nulla delectus tempora repellat necessitatibus natus deserunt error quibusdam esse exercitationem?</p>
+            <br>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Est vel illo nesciunt quos optio repudiandae in laudantium aut inventore sapiente nostrum, quod ad odit facilis ab dolor, voluptates quaerat! Odit dolore quia possimus fugiat architecto nihil molestiae voluptas quis, nisi corrupti. Voluptatum deleniti sapiente, iste, ipsa explicabo consequuntur hic quam accusantium ad maxime asperiores veritatis! Fugit maxime quos tempora exercitationem expedita, magni ipsa nemo beatae doloribus natus corporis a tempore harum veniam, voluptas nihil omnis aliquid odit eos rerum porro ratione unde. Debitis, porro laborum, quae reprehenderit ad dicta voluptates asperiores amet iste earum animi quis ipsum necessitatibus sunt. Aut.</p>
+            <br>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Inventore excepturi expedita similique velit illo. Culpa officiis sequi, suscipit et eos harum totam consequatur ipsum repellat reiciendis, facilis id quisquam exercitationem magnam quaerat? Enim voluptatum perspiciatis, possimus atque hic adipisci? A, perferendis. Ex quasi soluta quas. Error, quibusdam asperiores? Expedita eveniet quos culpa vel? Voluptatum repellat vero dolorum, illum assumenda esse voluptate dolor dolorem sapiente, aut officiis itaque, libero accusamus quod.</p>
+
+
+            <div class="comment-box">
+              <h3>Leave a comment</h3>
+              <form class="comment-form">
+                <input type="text" placeholder="Enter name">
+                <input type="email" placeholder="Enter email">
+                <textarea rows="5" placeholder="Your comment"></textarea>
+                <button type="submit" class="hero-btn red-btn">POST COMMENT</button>
+              </form>
+            </div>
+
+
+
+          </div>
+          <div class="blog-right">
+            <h3>Post Categories</h3>
+            <div>
+              <span>Business Analytics</span>
+              <span>21</span>
+            </div>
+            <div>
+              <span>Data Science</span>
+              <span>28</span>
+            </div>
+            <div>
+              <span>Machine Learning</span>
+              <span>15</span>
+            </div>
+            <div>
+              <span>Computer Science</span>
+              <span>34</span>
+            </div>
+            <div>
+              <span>AutoCAD</span>
+              <span>42</span>
+            </div>
+            <div>
+              <span>Journalism</span>
+              <span>22</span>
+            </div>
+            <div>
+              <span>Commerce</span>
+              <span>30</span>
+            </div>
+          </div>
+        </div>
+     </section>
+
+
+
+
+    <!-- footer -->
+    <section class="footer" id="about">
+      <h4>About Us</h4>
+      <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Quae molestias
+        facere laborum commodi <br />temporibus alias laudantium. Sapiente
+        quaerat quod facere.
+      </p>
+      <div class="icons">
+        <i class="fa fa-facebook"></i>
+        <i class="fa fa-twitter"></i>
+        <i class="fa fa-instagram"></i>
+        <i class="fa fa-linkedin"></i>
+      </div>
+      <p>Made with <i class="fa fa-heart-o"></i> by Niraj</p>
+    </section>
+
+    <!-- Javascript for toggle menu -->
+    <script>
+      var navLinks = document.getElementById("navLinks");
+
+      function showMenu() {
+        navLinks.style.right = "0";
+      }
+      function hideMenu() {
+        navLinks.style.right = "-200px";
+      }
+    </script>
+  </body>
+</html>

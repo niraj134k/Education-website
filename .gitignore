@@ -1,0 +1,8 @@
+# Ignore system files
+.DS_Store
+
+# Ignore any environment files you might add
+.env
+
+# Ignore logs (if any appear)
+*.log
